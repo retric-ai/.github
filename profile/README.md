@@ -1,6 +1,6 @@
 ## Retric
 
-**Independent DevOps, cloud and Kubernetes consultancy.** We build reliable platforms (Kubernetes, CI/CD, infrastructure as code and observability) and help teams adopt AI-assisted engineering without giving up rigor.
+**Retric is the independent DevOps, cloud and Kubernetes practice of [Daniel Petty](https://github.com/dan-petty).** It builds reliable platforms (Kubernetes, CI/CD, infrastructure as code and observability) and helps teams adopt AI-assisted engineering without giving up rigor.
 
 🌐 [retric.ai](https://retric.ai) · ✉️ [contact@retric.ai](mailto:contact@retric.ai)
 
@@ -8,9 +8,9 @@
 
 | Project | What it does |
 |---|---|
-| [github-actions](https://github.com/retric-ai/github-actions) | Reusable workflows and composite actions: Python quality gates, CodeQL, releases, Kubernetes tooling |
-
-More tools are on the way: an SRE workstation CLI, Prometheus exporters, Terraform modules and an SRE service template.
+| [devops-cli](https://github.com/dan-petty/devops-cli) | Workstation CLI for SREs: Git, Kubernetes, Argo CD, Grafana and Prometheus workflows, code review where static scanners find the defects and AI models explain them, and an MCP server |
+| [infra](https://github.com/dan-petty/infra) | Infrastructure templates: OpenTofu modules for EKS, AKS, GKE and GitHub, Ansible roles for k3s, Kustomize bases and Helm values, validated in CI |
+| [github-workflows](https://github.com/dan-petty/github-workflows) | Reusable GitHub Actions workflows and a Copier template for new repositories, with versioned releases |
 
 ### Services
 
